@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+:root{
+  --black : #101010;
+  --lightBlack: #222222;
+  --orange: #FF7518;
+  --lightOrange: #FFE0C2
+}
+
+@theme {
+  --font-heading : var(--font-heading);
+  --font-subheading: var(--font-subheading);
+};
+
+body{
+  background-color: #101010;
+  color: #FFFFFF;
+}
