@@ -114,11 +114,7 @@ const Banner = () => {
               className="relative h-full w-full"
             >
               <Image
-<<<<<<< HEAD
                 src={img.p_6}
-=======
-                src={img.section_7}
->>>>>>> 08be8b564f3b1ddf00c32400eccb809c8822689e
                 alt="Pro Fuel premium sports nutrition product"
                 fill
                 priority
@@ -148,11 +144,7 @@ const Banner = () => {
               className="relative h-28 w-28 overflow-hidden rounded-full border border-[#FF7518]/50 bg-[#222222] p-1 shadow-[0_10px_40px_rgba(255,117,24,0.2)] sm:h-40 sm:w-40 md:h-48 md:w-48"
             >
               <Image
-<<<<<<< HEAD
                 src={img.p_5}
-=======
-                src={img.section_8}
->>>>>>> 08be8b564f3b1ddf00c32400eccb809c8822689e
                 alt="Pro Fuel sports nutrition collection"
                 fill
                 sizes="192px"

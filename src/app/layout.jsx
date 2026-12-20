@@ -1,28 +1,25 @@
-import { Sora , Bebas_Neue, Poppins } from "next/font/google";
+
+import { Sora, Bebas_Neue, Poppins } from "next/font/google";
 import "./globals.css";
 import Navbar from "./components/Navbar";
-<<<<<<< HEAD
-import Footer from ".//components/Footer";
-=======
 import Footer from "./components/Footer";
->>>>>>> 08be8b564f3b1ddf00c32400eccb809c8822689e
 
 const sora = Sora({
   subsets: ["latin"],
   variable: "--font-heading",
-  weight: ['600','700','800']
+  weight: ["600", "700", "800"],
 });
 
 const bebas = Bebas_Neue({
   subsets: ["latin"],
   variable: "--font-subheading",
-  weight: ['400']
-})
+  weight: ["400"],
+});
 
 const poppins = Poppins({
   subsets: ["latin"],
-  weight: ['100','200','300','400','500','600','700','800']
-})
+  weight: ["100", "200", "300", "400", "500", "600", "700", "800"],
+});
 
 export const metadata = {
   title: "Create Next App",
@@ -36,10 +33,10 @@ export default function RootLayout({ children }) {
       className={`${sora.variable} ${bebas.variable} ${poppins.className} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
-        <Navbar/>
+        <Navbar />
         {children}
-        <Footer/>
-        </body>
+        <Footer />
+      </body>
     </html>
   );
 }
